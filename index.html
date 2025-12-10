@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AnimeVerse — Explore Anime World</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">Explore Anime</div>
+        <nav>
+            <a href="#popular">Popular</a>
+            <a href="#movies">Movies</a>
+            <a href="#series">Series</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Dive Into Infinite Anime Worlds</h1>
+            <p>Watch, explore, and discover your favorite animes & movies — One place, unlimited adventure.</p>
+            <button onclick="window.scrollTo({top:document.querySelector('#popular').offsetTop,behavior:'smooth'})">Explore Now</button>
+        </div>
+    </section>
+
+    <h2 class="section-title" id="popular">🔥 Popular Anime</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/9/94/NarutoCoverTankobon1.jpg" alt="Naruto">
+            <div class="card-title">Naruto Shippuden</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=naruto+episodes','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://images.justwatch.com/poster/306747132/s718/attack-on-titan.jpg" alt="AOT">
+            <div class="card-title">Attack on Titan</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=attack+on+titan','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/S/pv-target-images/a0cb3885c44b8305ac89ba7ce98e8cd978bf3ebba6a151a00dbf2d528e98bf3b.jpg" alt="One Piece">
+            <div class="card-title">One Piece</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=one+piece+episodes','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWRaIUYW6W8mWGutUKJkRbKn2rOkYq9HN4Dg&s" alt="Demon Slayer">
+            <div class="card-title">Demon Slayer</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=demon+slayer','_blank')">Watch</button>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="movies">🎬 Anime Movies</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BOTkzMGIyYzAtMDQyYi00OTkxLWI2ZGMtODNmYjMyMWM3ZGY1XkEyXkFqcGc@._V1_.jpg" alt="Your Name">
+            <div class="card-title">Your Name</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=your+name+full+movie','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://www.tallengestore.com/cdn/shop/files/SpiritedAway-HayaoMiyazaki-StudioGhibli-JapaneseAnimationMoviePoster_d1532f87-1ab6-4b2d-bdaa-7e33addf7ed9.jpg?v=1733380932" alt="Spirited Away">
+            <div class="card-title">Spirited Away</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=spirited+away+full+movie','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMmJiYWI4ZjktMzgyZS00MjBiLThmOTYtZWJmOTUzOTFkMTFiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" alt="Weathering With You">
+            <div class="card-title">Weathering With You</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=weathering+with+you','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/en/7/77/Gekij%C5%8D-ban_Jujutsu_Kaisen_0.png" alt="Jujutsu Movie">
+            <div class="card-title">Jujutsu Kaisen 0</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=jujutsu+kaisen+0+movie','_blank')">Watch</button>
+        </div>
+    </div>
+
+    <h2 class="section-title" id="series">📺 Anime Series</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BMDYyZDEzNzktNDVhNS00MjJiLWJlZjgtY2IzZDY0OTNjMDU3XkEyXkFqcGc@._V1_.jpg" alt="Bleach">
+            <div class="card-title">Bleach TYBW</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=bleach+episodes','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://images.justwatch.com/poster/199736429/s718/sword-art-online-ii.jpg" alt="SAO">
+            <div class="card-title">Sword Art Online</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=sword+art+online','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BYTgyZDhmMTEtZDFhNi00MTc4LTg3NjUtYWJlNGE5Mzk2NzMxXkEyXkFqcGc@._V1_.jpg" alt="Death Note">
+            <div class="card-title">Death Note</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=death+note','_blank')">Watch</button>
+        </div>
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/M/MV5BZmMzNGVhODktYmU5MS00MDg1LThlNTEtNTMyYTg5MDA0Njk4XkEyXkFqcGc@._V1_.jpg" alt="Chainsaw">
+            <div class="card-title">Chainsaw Man</div>
+            <button onclick="window.open('https://www.youtube.com/results?search_query=chainsaw+man','_blank')">Watch</button>
+        </div>
+    </div>
+
+    <footer id="contact">
+        © 2025 Explore Anime — Built for Anime Fans ❤️
+    </footer>
+
+</body>
+
+</html>
